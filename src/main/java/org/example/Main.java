@@ -20,7 +20,7 @@ public class Main {
             WebElement flipkartCloseBtn = driver.findElement(By.className("_30XB5F"));
             flipkartCloseBtn.click();
         } catch (Exception e) {
-            System.out.println("Login popup not found or already closed.");
+            System.out.println("Login popup not found or  closed.");
         }
 
         // Search for "iMac"
